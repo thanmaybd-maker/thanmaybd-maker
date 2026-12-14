@@ -1,5 +1,9 @@
 ![Thanmay BD — a little robot coding by a rainy window. Just one more change.](assets/one-more-change.gif)
 
+[![A mint robot snake eating my public GitHub contributions](assets/snake.svg)](https://github.com/thanmaybd-maker?tab=overview)
+
+[All repositories](https://github.com/thanmaybd-maker?tab=repositories) · [Try BriefReady](https://briefready-finals.pages.dev/) · [BriefReady source](https://github.com/thanmaybd-maker/briefready)
+
 ## Hey, I’m Thanmay.
 
 I build web and Android apps. If I have to lean over someone’s shoulder and say “click there,” I’ve got one more change to make.
