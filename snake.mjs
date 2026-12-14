@@ -21,7 +21,7 @@ for (let x = 0; x < cols; x++) {
     const y = x % 2 ? 6-j : j
     const level = days.get(x + ',' + y)
     const u = 26 + x*16, v = 19 + y*16
-    const when = ((path.length + 10)*tick/duration).toFixed(5)
+    const when = ((cols*7 - 1 - path.length + 10)*tick/duration).toFixed(5)
     path.push(u + ',' + v)
     if (level === undefined) continue
     grid += `<rect x="${u-6}" y="${v-6}" width="12" height="12" rx="3" fill="${colors[level]}">`
@@ -31,7 +31,7 @@ for (let x = 0; x < cols; x++) {
 }
 // Equal length steps keep each bite in time with the calendar.
 const lastY = cols % 2 ? 115 : 19
-const route = 'M-134,19 L' + path.join(' ') + ' ' + (26+(cols+17)*16) + ',' + lastY
+const route = 'M' + (26+(cols+9)*16) + ',' + lastY + ' L' + path.reverse().join(' ') + ' -262,19'
 let snake = ''
 for (let i=9; i>=0; i--) {
   const size = 7 - Math.floor(i/2)
